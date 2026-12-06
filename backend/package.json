@@ -1,0 +1,40 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "dev": "nodemon server.js",
+  "start": "node server.js",
+  "seed:admin": "node utils/seedAdmin.js",
+  "seed:test": "node utils/seedTestUsers.js",
+  "mark:demo": "node utils/markDemo.js",
+  "test": "node --test",
+  "test:api": "node tests/api/authorization.check.js",
+  "reset:admin": "node utils/resetAdmin.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "libphonenumber-js": "^1.13.17",
+    "mongoose": "^9.12.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

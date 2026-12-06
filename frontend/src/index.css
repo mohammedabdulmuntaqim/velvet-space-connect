@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #101c2c;
+  --color-velvet: #6c3b83;
+  --color-lavender: #e9ddf0;
+  --color-cream: #f8f5ef;
+
+  /* Theme-aware colors (these change in dark mode) */
+  --color-page: #f8f5ef;
+  /* page background */
+  --color-surface: #ffffff;
+  /* cards, navbar */
+  --color-ink: #101c2c;
+  /* main text */
+  --color-tint: #e9ddf0;
+  /* soft highlight backgrounds */
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Dark mode values: applied when <html class="dark"> */
+.dark {
+  --color-page: #0b1320;
+  --color-surface: #162336;
+  --color-ink: #f1ecf6;
+  --color-tint: #2b2142;
+  --color-velvet: #9a5fb5;
+  /* lighter purple so it stays readable */
+}
+
+body {
+  @apply bg-page text-ink font-sans antialiased transition-colors duration-300;
+}
+
+@layer components {
+  .input {
+    @apply w-full rounded-xl border border-ink/20 bg-surface px-4 py-2.5 text-sm text-ink outline-none transition focus:border-velvet focus:ring-2 focus:ring-velvet/30;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-velvet px-6 py-2.5 font-semibold text-white shadow-md transition hover:bg-navy hover:shadow-lg active:scale-95;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-velvet px-6 py-2.5 font-semibold text-velvet transition hover:bg-velvet hover:text-white active:scale-95;
+  }
+
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+}
+/* Listening animation of the AI assistant */
+@keyframes assistant-wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.wave-bar {
+  transform-origin: center;
+  animation: assistant-wave 0.9s ease-in-out infinite;
+}
