@@ -11,7 +11,8 @@
   "mark:demo": "node utils/markDemo.js",
   "test": "node --test",
   "test:api": "node tests/api/authorization.check.js",
-  "reset:admin": "node utils/resetAdmin.js"
+  "reset:admin": "node utils/resetAdmin.js",
+  "reset:demo": "node utils/resetDemo.js"
 },
   "keywords": [],
   "author": "",
