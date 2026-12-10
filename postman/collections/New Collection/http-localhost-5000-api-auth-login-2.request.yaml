@@ -1,9 +1,0 @@
-$kind: http-request
-name: http://localhost:5000/api/auth/login
-description: admin login
-url: http://localhost:5000/api/auth/login
-method: POST
-body:
-  type: json
-  content: '{"name":"Platform Admin","email":"admin@velvetspace.com","password":"Admin@12345"}'
-order: 7000

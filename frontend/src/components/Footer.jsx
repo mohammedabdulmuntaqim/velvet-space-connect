@@ -14,7 +14,8 @@ export default function Footer() {
                     <ul className="space-y-2 text-sm">
                         <li><Link to="/explore" className="hover:text-white">All Properties</Link></li>
                         <li><Link to="/trending" className="hover:text-white">Trending</Link></li>
-                        <li><Link to="/category/villa" className="hover:text-white">Villas</Link></li>                    </ul>
+                        <li><Link to="/category/villa" className="hover:text-white">Villas</Link></li>
+                    </ul>
                 </div>
                 <div>
                     <h4 className="mb-3 font-semibold text-white">Company</h4>
@@ -33,6 +34,8 @@ export default function Footer() {
             </div>
             <div className="border-t border-white/10 py-4 text-center text-xs">
                 © {new Date().getFullYear()} Velvet Space Connect. All rights reserved.
+                {/* The new line: tells visitors this is a demo */}
+                <p className="mt-1 opacity-70">Portfolio project. Listings are sample data.</p>
             </div>
         </footer>
     )
